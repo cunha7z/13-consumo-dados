@@ -8,6 +8,8 @@ export default function CadastrarPage() {
   const [idade, setIdade] = useState('')
   const [email, setEmail] = useState('')
   const [telefone, setTelefone] = useState('')
+  const [estadocivil, setEstadoCivil] = useState('')
+  const [nacionalidade, setNacionalidade] = useState('')
   const [mensagem, setMensagem] = useState('')
   const [erro, setErro] = useState('')
 
@@ -17,12 +19,14 @@ export default function CadastrarPage() {
     setErro('')
 
     try {
-      await api.post('/usuarios', { nome, sobrenome, idade, email, telefone })
+      await api.post('/usuarios', { nome, sobrenome, idade, email, telefone, estadocivil, nacionalidade })
       setNome('')
       setSobrenome('')
       setIdade('')
       setEmail('')
       setTelefone('')
+      setEstadoCivil('')
+      setNacionalidade('')
       setMensagem('Usuário cadastrado com sucesso.')
     } catch (error) {
       console.error('Erro ao cadastrar usuário:', error)
@@ -91,6 +95,26 @@ export default function CadastrarPage() {
           required
           type='tel'
           value={telefone}
+        />
+        <label htmlFor='estadocivil'>Estado Civil</label>
+        <input
+          autoComplete='estadocivil'
+          id='estadocivil'
+          onChange={event => setEstadoCivil(event.target.value)}
+          placeholder='Ex.: Solteiro..'
+          required
+          type='estadocivil'
+          value={estadocivil}
+        />
+        <label htmlFor='nacionalidade'>Nacionalidade</label>
+        <input
+          autoComplete='nacionalidade'
+          id='nacionalidade'
+          onChange={event => setNacionalidade(event.target.value)}
+          placeholder='Ex.: Brasileiro..'
+          required
+          type='nacionalidade'
+          value={nacionalidade}
         />
 
         <button type='submit'>Cadastrar usuário</button>

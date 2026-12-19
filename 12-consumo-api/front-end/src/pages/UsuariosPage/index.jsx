@@ -38,6 +38,8 @@ export default function UsuariosPage() {
                 <strong>{usuario.nome}</strong> <a href={`mailto:${usuario.sobrenome}`}>{usuario.sobrenome}</a>
                 <a href={`mailto:${usuario.email}`}>{usuario.email}</a>
                 <a href={`mailto:${usuario.idade}`}>{usuario.idade}</a>
+                <a href={`mailto:${usuario.estadocivil}`}>{usuario.estadocivil}</a>
+                <a href={`mailto:${usuario.nacionalidade}`}>{usuario.nacionalidade}</a>
               </div>
               <a className='usuario-telefone' href={`tel:${usuario.telefone?.replace(/[^\d+]/g, '')}`}>
                 {usuario.telefone}

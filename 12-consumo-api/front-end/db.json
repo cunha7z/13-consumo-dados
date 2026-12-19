@@ -6,6 +6,8 @@
       "idade": "20",
       "email": "ana.silva@email.com",
       "telefone": "(71) 99123-4567",
+      "estadocivil": "Solteiro",
+      "nacionalidade": "Brasileiro",
       "id": "6ZgnMM5NDvM"
     },
     {
@@ -14,6 +16,8 @@
       "idade": "40",
       "email": "carlos.santos@email.com",
       "telefone": "(71) 99234-5678",
+      "estadocivil": "Casado",
+      "nacionalidade": "Brasileiro",
       "id": "SrfSYxB4VwQ"
     },
     {
@@ -22,6 +26,8 @@
       "idade": "37",
       "email": "mariana.oliveira@email.com",
       "telefone": "(71) 98345-6789",
+      "estadocivil": "Solteiro",
+      "nacionalidade": "Alemã",
       "id": "OW_fsryEBzU"
     },
     {
@@ -30,6 +36,8 @@
       "idade": "50",
       "email": "marta@gmail.com",
       "telefone": "713546321353",
+      "estadocivil": "Casada",
+      "nacionalidade": "Brasileiro",
       "id": "mIxHXmzoogE"
     }
   ],
